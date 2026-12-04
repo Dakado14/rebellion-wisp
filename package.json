@@ -1,5 +1,4 @@
-
-{
+\{
   "name": "rebellion-wisp",
   "version": "1.0.0",
   "private": true,
@@ -8,6 +7,6 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "@mercuryworkshop/wisp-js": "0.4.0"
+    "@mercuryworkshop/wisp-js": "0.5.4"
   }
 }
